@@ -1,0 +1,5 @@
+{
+  "name": "Question Formatter",
+  "description": "A tool to automatically format and standardize exam questions from unstructured text.",
+  "requestFramePermissions": []
+}
